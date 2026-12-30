@@ -1,0 +1,159 @@
+{
+  "version": "sbdb-belt-f64-v1",
+  "source": "https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html",
+  "retrievedAt": "2026-10-06T01:51:04.330Z",
+  "count": 1472649,
+  "fields": [
+    "spkid",
+    "a",
+    "e",
+    "i",
+    "om",
+    "w",
+    "ma",
+    "n",
+    "epoch",
+    "H",
+    "condition_code"
+  ],
+  "classes": [
+    "IMB",
+    "MBA",
+    "OMB"
+  ],
+  "precision": "full-prec",
+  "frame": "J2000 ecliptic",
+  "epochScale": "TDB",
+  "method": "osculating-elements-two-body",
+  "chunks": [
+    {
+      "file": "/asteroid-catalog/belt-00.f64.gz",
+      "count": 100000,
+      "bytes": 8800000,
+      "sha256": "9b22bd39daa93729f8c976a628aff10d65ee72805b1c345835c03187bba53781",
+      "transferBytes": 5156155,
+      "encoding": "byte-shuffle-gzip-v1"
+    },
+    {
+      "file": "/asteroid-catalog/belt-01.f64.gz",
+      "count": 100000,
+      "bytes": 8800000,
+      "sha256": "ef77c1e4cec4f344efce275ad1e7a2f26f9076b2468bcd31f5c21e6f150f84a4",
+      "transferBytes": 5141495,
+      "encoding": "byte-shuffle-gzip-v1"
+    },
+    {
+      "file": "/asteroid-catalog/belt-02.f64.gz",
+      "count": 100000,
+      "bytes": 8800000,
+      "sha256": "cc08422ead78b3cb80ca667513b1c9b6d0f7243a1bc86793579edae75d93a9dc",
+      "transferBytes": 5142827,
+      "encoding": "byte-shuffle-gzip-v1"
+    },
+    {
+      "file": "/asteroid-catalog/belt-03.f64.gz",
+      "count": 100000,
+      "bytes": 8800000,
+      "sha256": "22e59715af92094db60a6473f8e6472f2a66c37d57bd85b52a47753ad6403e38",
+      "transferBytes": 5142070,
+      "encoding": "byte-shuffle-gzip-v1"
+    },
+    {
+      "file": "/asteroid-catalog/belt-04.f64.gz",
+      "count": 100000,
+      "bytes": 8800000,
+      "sha256": "eba36e0b41921082659d22ff78b21e6a9c6e021e960a2b4af7dd636136e6d1c4",
+      "transferBytes": 5147866,
+      "encoding": "byte-shuffle-gzip-v1"
+    },
+    {
+      "file": "/asteroid-catalog/belt-05.f64.gz",
+      "count": 100000,
+      "bytes": 8800000,
+      "sha256": "c5864cd1991c9eaca1a56fc23d4d2935eb1d0c9da62c3825b79be5900f90d414",
+      "transferBytes": 5153189,
+      "encoding": "byte-shuffle-gzip-v1"
+    },
+    {
+      "file": "/asteroid-catalog/belt-06.f64.gz",
+      "count": 100000,
+      "bytes": 8800000,
+      "sha256": "d18affa8f25419bc0727cc4801d30e85fc3b1e2e031e83e2a4ec26d0328e71dd",
+      "transferBytes": 5151072,
+      "encoding": "byte-shuffle-gzip-v1"
+    },
+    {
+      "file": "/asteroid-catalog/belt-07.f64.gz",
+      "count": 100000,
+      "bytes": 8800000,
+      "sha256": "8db4a10b097467ee300aea15ff906164cc3dbda0f29d02ddfc64cdda2bc6e680",
+      "transferBytes": 5150133,
+      "encoding": "byte-shuffle-gzip-v1"
+    },
+    {
+      "file": "/asteroid-catalog/belt-08.f64.gz",
+      "count": 100000,
+      "bytes": 8800000,
+      "sha256": "98e6e8d30b81fd26cb6fd4958a47d756325aef7acae6fac738997fdca46e74ce",
+      "transferBytes": 5229154,
+      "encoding": "byte-shuffle-gzip-v1"
+    },
+    {
+      "file": "/asteroid-catalog/belt-09.f64.gz",
+      "count": 100000,
+      "bytes": 8800000,
+      "sha256": "05c5a05c53aeda9b12476f9df05b6acba4f7aad1a0d35d19cd9166addbd7c6e3",
+      "transferBytes": 5286192,
+      "encoding": "byte-shuffle-gzip-v1"
+    },
+    {
+      "file": "/asteroid-catalog/belt-10.f64.gz",
+      "count": 100000,
+      "bytes": 8800000,
+      "sha256": "7f1ed2f38f1358a8bbc957092cbd2252a20a46f6db45c23d73b35ffc4390b3a2",
+      "transferBytes": 5243812,
+      "encoding": "byte-shuffle-gzip-v1"
+    },
+    {
+      "file": "/asteroid-catalog/belt-11.f64.gz",
+      "count": 100000,
+      "bytes": 8800000,
+      "sha256": "520100f5ece1ce6dbe34926715d2d9d535d9533811e838c081f5b0f813583af1",
+      "transferBytes": 5240046,
+      "encoding": "byte-shuffle-gzip-v1"
+    },
+    {
+      "file": "/asteroid-catalog/belt-12.f64.gz",
+      "count": 100000,
+      "bytes": 8800000,
+      "sha256": "d527a9830b852288ceefce057d8f613948d761378e701fd34e078c21d6da487f",
+      "transferBytes": 5249702,
+      "encoding": "byte-shuffle-gzip-v1"
+    },
+    {
+      "file": "/asteroid-catalog/belt-13.f64.gz",
+      "count": 100000,
+      "bytes": 8800000,
+      "sha256": "16401153c98f166914d8137b5bf1d524816f9d00f53bfc35d1dffaf422838f67",
+      "transferBytes": 5269246,
+      "encoding": "byte-shuffle-gzip-v1"
+    },
+    {
+      "file": "/asteroid-catalog/belt-14.f64.gz",
+      "count": 72649,
+      "bytes": 6393112,
+      "sha256": "b7e45a18437cf2bbd9437b4d42043b31e84bb446d9d4ad0357ded635565812a2",
+      "transferBytes": 3814898,
+      "encoding": "byte-shuffle-gzip-v1"
+    }
+  ],
+  "downloadBytes": 76517857,
+  "bright": {
+    "file": "/asteroid-catalog/bright.bin.gz",
+    "count": 64647,
+    "limit": 15,
+    "bytes": 969713,
+    "sha256": "0d6dad90a7cd41d91faf4c8be7c12b779ad55441b4a74cf107607f13e48635d8",
+    "transferBytes": 847287
+  }
+}

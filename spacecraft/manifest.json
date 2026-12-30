@@ -1,0 +1,593 @@
+{
+  "version": "spacecraft-art-v1",
+  "note": "Official renders with transparent backgrounds, trimmed and re-encoded as WebP panel thumbnails; no shapes were altered.",
+  "encoder": "Chrome OffscreenCanvas WebP, quality 0.9, long edge at most 400 px",
+  "images": {
+    "voyager": {
+      "file": "/spacecraft/voyager.webp",
+      "width": 400,
+      "height": 296,
+      "bytes": 15662,
+      "sha256": "4d73790ab78c20a5d3107a87d59794d19ef6edc2d273f5c55e5f8de84083b34e",
+      "title": "Voyager spacecraft model",
+      "source": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_model.png",
+      "credit": "NASA / JPL-Caltech",
+      "licence": "Public domain",
+      "original": {
+        "width": 1700,
+        "height": 1233,
+        "sha256": "b5cbe168e298b12727cc13ed66a9ed49307497e38815fbcc753b414c389eb761"
+      },
+      "crop": [
+        20,
+        1,
+        1659,
+        1229
+      ]
+    },
+    "newhorizons": {
+      "file": "/spacecraft/newhorizons.webp",
+      "width": 396,
+      "height": 400,
+      "bytes": 33598,
+      "sha256": "1b58ef6c55693791c6c1510c3440714787785da398c1bf41f55d3c18d8f3a1d9",
+      "title": "New Horizons spacecraft model",
+      "source": "https://commons.wikimedia.org/wiki/File:New_Horizons_spacecraft_model_2.png",
+      "credit": "NASA / JHUAPL / SwRI",
+      "licence": "Public domain",
+      "original": {
+        "width": 2037,
+        "height": 2058,
+        "sha256": "13bebfb9516dc8133146fcc7a4ebf0162290974b3debda9641ef65c095b4a1a2"
+      },
+      "crop": [
+        0,
+        0,
+        2037,
+        2058
+      ]
+    },
+    "parker": {
+      "file": "/spacecraft/parker.webp",
+      "width": 400,
+      "height": 356,
+      "bytes": 17018,
+      "sha256": "fbdbc209f8ed88558c65f9a5b6a9bae186c916e93c3645565ea62757aba7d91b",
+      "title": "Parker Solar Probe spacecraft model",
+      "source": "https://commons.wikimedia.org/wiki/File:Parker_Solar_Probe_spacecraft_model_2.png",
+      "credit": "NASA / Johns Hopkins APL",
+      "licence": "Public domain",
+      "original": {
+        "width": 2218,
+        "height": 1972,
+        "sha256": "e8cf3b4186af8d529e04bfce865fb3fba0aaba98f0740f574469e4be6a0057dc"
+      },
+      "crop": [
+        0,
+        0,
+        2218,
+        1972
+      ]
+    },
+    "solarorbiter": {
+      "file": "/spacecraft/solarorbiter.webp",
+      "width": 400,
+      "height": 321,
+      "bytes": 15734,
+      "sha256": "d5c6512b22cf59d50330493a53dfbb245960aed25eafedc6c9083c52405c7430",
+      "title": "Artist's impression of Solar Orbiter (cut-out)",
+      "source": "https://sci.esa.int/web/solar-orbiter/-/55748-artists-impression-of-solar-orbiter",
+      "credit": "ESA",
+      "licence": "ESA image, used with credit",
+      "original": {
+        "width": 1600,
+        "height": 900,
+        "sha256": "b8eec24b032fb427eaa1905f6566398c7d721ac868aadac95be8cd8aed8d93ff"
+      },
+      "crop": [
+        274,
+        4,
+        1117,
+        896
+      ]
+    },
+    "bepicolombo": {
+      "file": "/spacecraft/bepicolombo.webp",
+      "width": 394,
+      "height": 400,
+      "bytes": 20454,
+      "sha256": "0e5cdbee9a4254d36a99db70fb5d39110b4210e289f6d2e51fc7e963aaaf6100",
+      "title": "BepiColombo spacecraft model",
+      "source": "https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_model.png",
+      "credit": "NASA / JPL-Caltech (Eyes on the Solar System)",
+      "licence": "Public domain",
+      "original": {
+        "width": 1750,
+        "height": 1750,
+        "sha256": "77f3c14ce0639090ab3268db2b0e4b7b6a82afb136891208610964caaab8a4c0"
+      },
+      "crop": [
+        21,
+        17,
+        1707,
+        1731
+      ]
+    },
+    "europaclipper": {
+      "file": "/spacecraft/europaclipper.webp",
+      "width": 400,
+      "height": 332,
+      "bytes": 19250,
+      "sha256": "85e0c9c34bf79538c8be54fc50f965a0a9c9493c3c2c92ed8934bab1eba14418",
+      "title": "Europa Clipper spacecraft model",
+      "source": "https://commons.wikimedia.org/wiki/File:Europa_Clipper_spacecraft_model.png",
+      "credit": "NASA / JPL-Caltech",
+      "licence": "Public domain",
+      "original": {
+        "width": 5423,
+        "height": 4500,
+        "sha256": "9700a17b2168605d459129eacf0b95fa1828fd6c0bd7ac43777d9e55bcfb5c42"
+      },
+      "crop": [
+        0,
+        0,
+        5423,
+        4500
+      ]
+    },
+    "juice": {
+      "file": "/spacecraft/juice.webp",
+      "width": 400,
+      "height": 180,
+      "bytes": 17884,
+      "sha256": "0ed05eceeae3b718ccb9431c302efa0447e26dca40827b1a93d9d588b7462a0e",
+      "title": "Artist's impression of the JUICE spacecraft (cut-out)",
+      "source": "https://sci.esa.int/web/juice/-/59339-artist-s-impression-of-the-juice-spacecraft",
+      "credit": "ESA / ATG medialab",
+      "licence": "ESA image, used with credit",
+      "original": {
+        "width": 4000,
+        "height": 2250,
+        "sha256": "65f9ab956bc14ea11725bb6f3a906b0ba3433e87c3e62b68c1f87809e98f34fc"
+      },
+      "crop": [
+        218,
+        132,
+        3254,
+        1465
+      ]
+    },
+    "lucy": {
+      "file": "/spacecraft/lucy.webp",
+      "width": 335,
+      "height": 400,
+      "bytes": 63902,
+      "sha256": "0d65e99bd515e4d4f80c5fe183724347053f9f0959c46750ad15205f914d4ade",
+      "title": "Lucy spacecraft model",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucy_spacecraft_model.png",
+      "credit": "NASA",
+      "licence": "Public domain",
+      "original": {
+        "width": 669,
+        "height": 800,
+        "sha256": "f97b30e48c9338e0852c5873c99381b85b1306e1fe0c354b5bdceca989e913eb"
+      },
+      "crop": [
+        0,
+        0,
+        669,
+        800
+      ]
+    },
+    "psyche": {
+      "file": "/spacecraft/psyche.webp",
+      "width": 400,
+      "height": 333,
+      "bytes": 23126,
+      "sha256": "65648d544523a14111a3ccef5349f3c6640c395620e05d47eb43618f1ab1f240",
+      "title": "Psyche spacecraft model",
+      "source": "https://commons.wikimedia.org/wiki/File:Psyche_spacecraft_model.png",
+      "credit": "NASA / JPL-Caltech / ASU / Maxar",
+      "licence": "Public domain",
+      "original": {
+        "width": 2000,
+        "height": 1667,
+        "sha256": "fa5f2d2a8b604cba8565dc9ee0f6f6af5b0ba3d4a6bbbd4199f2defaf1153cca"
+      },
+      "crop": [
+        0,
+        0,
+        2000,
+        1667
+      ]
+    },
+    "jwst": {
+      "file": "/spacecraft/jwst.webp",
+      "width": 400,
+      "height": 300,
+      "bytes": 30848,
+      "sha256": "c05b7dd738ee1818bf596c412b806a8264f40de7484df6e9271fe824e599bb5e",
+      "title": "JWST spacecraft model",
+      "source": "https://commons.wikimedia.org/wiki/File:JWST_spacecraft_model_1.png",
+      "credit": "NASA",
+      "licence": "Public domain",
+      "original": {
+        "width": 2564,
+        "height": 1922,
+        "sha256": "9f520a9bf2d9b39659088b8c2fd963c128fcdd2f71dfbd4563e5466246e758a3"
+      },
+      "crop": [
+        0,
+        0,
+        2564,
+        1922
+      ]
+    }
+  },
+  "models": {
+    "voyager": {
+      "file": "/spacecraft/models/voyager.glb",
+      "bytes": 542396,
+      "sha256": "697c8ef9e90832d4f71f7f044c26fd038233e9b978da356bea70ff6c830e79d5",
+      "triangles": 17345,
+      "sourceTriangles": 20392,
+      "sizeMeters": [
+        7.751,
+        11.038,
+        16.909
+      ],
+      "sizeKm": null,
+      "face": {
+        "target": "earth",
+        "axis": [
+          0,
+          1,
+          0
+        ]
+      },
+      "roll": [
+        0,
+        0,
+        1
+      ],
+      "source": "https://eyes.nasa.gov/assets/static/models/sc_voyager/Voyager.gltf",
+      "credit": "NASA / JPL-Caltech (Eyes on the Solar System)",
+      "licence": "Public domain",
+      "original": {
+        "file": "Voyager.gltf",
+        "bytes": 9225,
+        "sha256": "628addd0bc0357eb6509533da2eb7117dc0b8e6f208e603606bb55f7ed0bf417"
+      }
+    },
+    "newhorizons": {
+      "file": "/spacecraft/models/newhorizons.glb",
+      "bytes": 320932,
+      "sha256": "1056c84f4e780023a62c67060329791e12d346f65d5c11174f9197ac1734da7b",
+      "triangles": 8268,
+      "sourceTriangles": 8268,
+      "sizeMeters": [
+        2.484,
+        2.026,
+        2.976
+      ],
+      "sizeKm": null,
+      "face": {
+        "target": "earth",
+        "axis": [
+          0,
+          1,
+          0
+        ]
+      },
+      "roll": [
+        0,
+        0,
+        1
+      ],
+      "source": "https://eyes.nasa.gov/assets/static/models/sc_new_horizons/new_horizons.gltf",
+      "credit": "NASA / JPL-Caltech (Eyes on the Solar System)",
+      "licence": "Public domain",
+      "original": {
+        "file": "new_horizons.gltf",
+        "bytes": 15407,
+        "sha256": "cc78afa44c372c65dd9766470bcb85a48b4ce4f277c7bf174b05c75f7d417edc"
+      }
+    },
+    "parker": {
+      "file": "/spacecraft/models/parker.glb",
+      "bytes": 573456,
+      "sha256": "2b5e73b66ba16b25b7673c32af570a04d5a2695338c1def8424f1b1a57006fb2",
+      "triangles": 29974,
+      "sourceTriangles": 39245,
+      "sizeMeters": [
+        5.748,
+        5.263,
+        6.611
+      ],
+      "sizeKm": null,
+      "face": {
+        "target": "sun",
+        "axis": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "roll": [
+        0,
+        1,
+        0
+      ],
+      "source": "https://eyes.nasa.gov/assets/static/models/sc_parker_solar_probe/PSP.gltf",
+      "credit": "NASA / JPL-Caltech (Eyes on the Solar System)",
+      "licence": "Public domain",
+      "original": {
+        "file": "PSP.gltf",
+        "bytes": 33099,
+        "sha256": "dfb36674a6cd0125015f4ec6496ea7d7e29bc9bd68e2dc2b1170fdcdc96ae28d"
+      }
+    },
+    "jwst": {
+      "file": "/spacecraft/models/jwst.glb",
+      "bytes": 778024,
+      "sha256": "4edf69757de422b092d6f322098e83d94fc448122b9eff0be1d67b040df188d8",
+      "triangles": 44181,
+      "sourceTriangles": 79012,
+      "sizeMeters": [
+        20.482,
+        11.449,
+        14.288
+      ],
+      "sizeKm": null,
+      "face": {
+        "target": "sun",
+        "axis": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "roll": [
+        0,
+        0,
+        1
+      ],
+      "source": "https://eyes.nasa.gov/assets/static/models/sc_jwst/webb_deployed.gltf",
+      "credit": "NASA / JPL-Caltech (Eyes on the Solar System)",
+      "licence": "Public domain",
+      "original": {
+        "file": "webb_deployed.gltf",
+        "bytes": 217980,
+        "sha256": "213f4dfd8904760b8a487953059417e874a59ac5382579a89fa2b4a9fd46464c"
+      }
+    },
+    "europaclipper": {
+      "file": "/spacecraft/models/europaclipper.glb",
+      "bytes": 1692324,
+      "sha256": "55c23825252f279fed44a45630b808e693e6f7fcc26dd2b61f8dc5267d3d17c5",
+      "triangles": 64505,
+      "sourceTriangles": 98387,
+      "sizeMeters": [
+        30.5,
+        18.025,
+        7.417
+      ],
+      "sizeKm": null,
+      "face": {
+        "target": "sun",
+        "axis": [
+          0,
+          1,
+          0
+        ]
+      },
+      "roll": [
+        0,
+        0,
+        1
+      ],
+      "source": "https://eyes.nasa.gov/assets/static/models/sc_europa_clipper/europa_clipper.gltf",
+      "credit": "NASA / JPL-Caltech (Eyes on the Solar System)",
+      "licence": "Public domain",
+      "original": {
+        "file": "europa_clipper.gltf",
+        "bytes": 40576,
+        "sha256": "a679d7e560e41a7158c2b72c588bfeaf3d7bc25a0b451511bb646ed60425b4c5"
+      }
+    },
+    "juice": {
+      "file": "/spacecraft/models/juice.glb",
+      "bytes": 462580,
+      "sha256": "4da78d60d3577d843e9ef8aab8a1f5d30203564069e866e8fe5d21bbcf40f69b",
+      "triangles": 31096,
+      "sourceTriangles": 44036,
+      "sizeMeters": [
+        14.906,
+        11.882,
+        26.981
+      ],
+      "sizeKm": null,
+      "face": {
+        "target": "sun",
+        "axis": [
+          1,
+          0,
+          0
+        ]
+      },
+      "roll": [
+        0,
+        1,
+        0
+      ],
+      "source": "https://eyes.nasa.gov/assets/static/models/sc_juice/juice.gltf",
+      "credit": "NASA / JPL-Caltech (Eyes on the Solar System)",
+      "licence": "Public domain",
+      "original": {
+        "file": "juice.gltf",
+        "bytes": 64129,
+        "sha256": "f40986b5f69e8ff70dc47d9b9c7700dfde14d6977846a5aa2cd5c8cd87e62633"
+      }
+    },
+    "lucy": {
+      "file": "/spacecraft/models/lucy.glb",
+      "bytes": 843976,
+      "sha256": "3c355a3638faa8b3a88714b73f86fd2c5ed72bb475b16e1aec6409c108ed7e60",
+      "triangles": 38374,
+      "sourceTriangles": 60829,
+      "sizeMeters": [
+        15.6,
+        7.07,
+        3.214
+      ],
+      "sizeKm": null,
+      "face": {
+        "target": "sun",
+        "axis": [
+          0,
+          0,
+          1
+        ]
+      },
+      "roll": [
+        0,
+        1,
+        0
+      ],
+      "source": "https://eyes.nasa.gov/assets/static/models/sc_lucy/lucy.gltf",
+      "credit": "NASA / JPL-Caltech (Eyes on the Solar System)",
+      "licence": "Public domain",
+      "original": {
+        "file": "lucy.gltf",
+        "bytes": 83571,
+        "sha256": "4f1e9197c1d1b0549c9b0b395e92a20f0a6e02e95fe1a3ccd9a23469d8f4b957"
+      }
+    },
+    "psyche": {
+      "file": "/spacecraft/models/psyche.glb",
+      "bytes": 379716,
+      "sha256": "d40c13341d3b3f8f35df2455e8bc64f95ecb408b7d50f4c6ddc66088586d9613",
+      "triangles": 23354,
+      "sourceTriangles": 23354,
+      "sizeMeters": [
+        24.737,
+        4.944,
+        7.339
+      ],
+      "sizeKm": null,
+      "face": {
+        "target": "sun",
+        "axis": [
+          0,
+          1,
+          0
+        ]
+      },
+      "roll": [
+        0,
+        0,
+        1
+      ],
+      "source": "https://eyes.nasa.gov/assets/static/models/sc_psyche/psyche.gltf",
+      "credit": "NASA / JPL-Caltech (Eyes on the Solar System)",
+      "licence": "Public domain",
+      "original": {
+        "file": "psyche.gltf",
+        "bytes": 49216,
+        "sha256": "ed41df89f8a0b66e72e9c3d49fa639e90a92c78ba638437121bbd8fff172e511"
+      }
+    },
+    "solarorbiter": {
+      "file": "/spacecraft/models/solarorbiter.glb",
+      "bytes": 599192,
+      "sha256": "d6ef91eabd3b8ecd9543a5f1403bab2e662afd1ed27631d748e7339cb253e2de",
+      "triangles": 9596,
+      "sourceTriangles": 9596,
+      "sizeMeters": [
+        6.741,
+        14.066,
+        17.908
+      ],
+      "sizeKm": null,
+      "face": {
+        "target": "sun",
+        "axis": [
+          1,
+          0,
+          0
+        ]
+      },
+      "roll": [
+        0,
+        1,
+        0
+      ],
+      "source": "https://scifleet.esa.int/downloads/solar_orbiter/solar_orbiter.fbx",
+      "credit": "ESA (Science Satellite Fleet)",
+      "licence": "ESA, non-commercial use with credit",
+      "original": {
+        "file": "solar_orbiter.fbx",
+        "bytes": 12739024,
+        "sha256": "4077fe95deedcff798a35bea764329d5be6dab91d08ff5eb6ec14ecebd04490c"
+      }
+    },
+    "bepicolombo": {
+      "file": "/spacecraft/models/bepicolombo.glb",
+      "bytes": 1147192,
+      "sha256": "9df5c6c2b29e91f359c261de487873ddbb8844f2b69f8114f2a4201fcedff71a",
+      "triangles": 44060,
+      "sourceTriangles": 111536,
+      "sizeMeters": [
+        29.985,
+        8.376,
+        6.165
+      ],
+      "sizeKm": null,
+      "face": {
+        "target": "sun",
+        "axis": [
+          0,
+          1,
+          0
+        ]
+      },
+      "roll": [
+        0,
+        0,
+        1
+      ],
+      "source": "https://scifleet.esa.int/downloads/bepi_mcs/bepi_mcs.fbx",
+      "credit": "ESA (Science Satellite Fleet)",
+      "licence": "ESA, non-commercial use with credit",
+      "original": {
+        "file": "bepi_mcs.fbx",
+        "bytes": 64991328,
+        "sha256": "f8a9cd2ecde2ae11f4589e8f533e3733a9aff3067d6b88f7c74fbf9801c16750"
+      }
+    },
+    "comet-67p": {
+      "file": "/spacecraft/models/comet-67p.glb",
+      "bytes": 478700,
+      "sha256": "e2eb519b141c1d6210ca8220d69a0c4da2266c4d00b4bd06a69d0a0e6f1d323a",
+      "triangles": 72701,
+      "sourceTriangles": 1484760,
+      "sizeMeters": null,
+      "sizeKm": [
+        4.626,
+        3.958,
+        3.556
+      ],
+      "face": null,
+      "roll": null,
+      "source": "https://scifleet.esa.int/downloads/67p/67p.fbx",
+      "credit": "ESA / Rosetta (Science Satellite Fleet)",
+      "licence": "ESA, non-commercial use with credit",
+      "original": {
+        "file": "67p.fbx",
+        "bytes": 40971472,
+        "sha256": "967740616227fe34b5c5af1293745dc7568ec361ff1603386f4f21f75346ad3d"
+      }
+    }
+  },
+  "modelsNote": "Geometry welded, simplified (meshoptimizer), quantized and meshopt-compressed; textures re-encoded as WebP (colour ≤768 px, normal and data maps ≤512 px). Shapes are the published models; nothing was added."
+}

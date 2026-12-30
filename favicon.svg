@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -32 64 64">
+  <defs>
+    <radialGradient id="sky" cy=".42" r=".75"><stop offset="0" stop-color="#152038"/><stop offset="1" stop-color="#05070e"/></radialGradient>
+    <radialGradient id="sun" cx=".36" cy=".3" r=".85"><stop offset="0" stop-color="#fff7e6"/><stop offset=".45" stop-color="#ffcf8a"/><stop offset="1" stop-color="#ec9336"/></radialGradient>
+    <radialGradient id="glow"><stop offset=".3" stop-color="#ffbe69" stop-opacity=".55"/><stop offset="1" stop-color="#ffbe69" stop-opacity="0"/></radialGradient>
+    <linearGradient id="orbit"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  </defs>
+  <rect data-tile="" x="-32" y="-32" width="64" height="64" rx="15" fill="url(#sky)"/>
+  <g data-mark="">
+    <circle r="21" fill="url(#glow)"/>
+    <g transform="rotate(-28)">
+      <path d="M-24 0A24 9.6 0 0 1 24 0" fill="none" stroke="url(#orbit)" stroke-width="2.6"/>
+      <circle r="9.2" fill="url(#sun)"/>
+      <path d="M24 0A24 9.6 0 0 1 -24 0" fill="none" stroke="url(#orbit)" stroke-width="2.6"/>
+      <circle cx="24" r="4.2" fill="#f4f6fa"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,442 @@
+{
+  "source_page": "https://www.solarsystemscope.com/textures/",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "credit_zh": "行星贴图：Solar System Scope（INOVE），CC BY 4.0。基于 NASA 影像与高程数据。",
+  "credit_en": "Planet textures by Solar System Scope (INOVE), licensed under CC BY 4.0. Based on NASA imagery and elevation data.",
+  "source_caveat": "The publisher notes that gaps in planetary mapping are filled with matching fictional terrain and colours are slightly more saturated: illustrative maps, not raw observation data.",
+  "modification_notice": "为网页显示进行了缩小、格式转换与压缩，没有改动地图内容。",
+  "total_asset_bytes": 13569054,
+  "assets": [
+    {
+      "path": "/textures/2k/earth-clouds.webp",
+      "id": "earth-clouds",
+      "source": "8k_earth_clouds.jpg",
+      "sourceSha256": "c792eca228989d36ebb45d3ea6ff1198be5e21a25d70d2fbcb2124ffd14ba7f5",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 488298,
+      "sha256": "421836e30a4613bff11f69a255090aefe5c53a57a34df504d5f4081105079a33"
+    },
+    {
+      "path": "/textures/2k/earth-night.webp",
+      "id": "earth-night",
+      "source": "8k_earth_nightmap.jpg",
+      "sourceSha256": "9894e83a585a22c1c425e7ca4f987a9ba625bf08ecee45d3c9dcacae3c2ad5f7",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 75628,
+      "sha256": "2964eba08eda7c6111e7ebf9666f24a197d6537e78c5774d414ffa3b85822077"
+    },
+    {
+      "path": "/textures/2k/earth.webp",
+      "id": "earth",
+      "source": "8k_earth_daymap.jpg",
+      "sourceSha256": "88ab060b6e7d241cfc590c69f528fab2b3247b738d40124cb590999a6fe44abc",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 143858,
+      "sha256": "0fb2637f4053eaec84bbf764f266953e2101b39bb45cd5146c1368ed25054b78"
+    },
+    {
+      "path": "/textures/2k/jupiter.webp",
+      "id": "jupiter",
+      "source": "8k_jupiter.jpg",
+      "sourceSha256": "0bd844bf20822c4e3e80882b077859833c0dac44c7e4e1e0cd63d1b1b6d43085",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 318388,
+      "sha256": "72480c7e4bfa70c28f8c8259f3bcdcfe1b9b5848bb334490f205029e8b83ec29"
+    },
+    {
+      "path": "/textures/2k/mars.webp",
+      "id": "mars",
+      "source": "8k_mars.jpg",
+      "sourceSha256": "4cc52149924abc6ae507d63032f994e1d42a55cb82c09e002d1a567ff66c23ee",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 231376,
+      "sha256": "3cffefe64212384598db58dfba492c558e326bb0ce0df1c211bc44d41f30e47e"
+    },
+    {
+      "path": "/textures/2k/mercury.webp",
+      "id": "mercury",
+      "source": "8k_mercury.jpg",
+      "sourceSha256": "5c8bd885ae3571c6ba2cd34b3446b9c6d767e314bf0ee8c1d5c147cadd388fc3",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 399588,
+      "sha256": "999787ce750ec633f8a8b06f1d60c5fe97e5ee346f494c69162c545f10f750f3"
+    },
+    {
+      "path": "/textures/2k/moon.webp",
+      "id": "moon",
+      "source": "8k_moon.jpg",
+      "sourceSha256": "d1875bcec83588ca25e4802e576f6bb9f88b39e1e403cb41ff55867419c54796",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 529192,
+      "sha256": "68d162705a229a4fd40d94ddfca64bc52d203f83e02612440e7adb621fb95d5d"
+    },
+    {
+      "path": "/textures/2k/neptune.webp",
+      "id": "neptune",
+      "source": "2k_neptune.jpg",
+      "sourceSha256": "cb42ea82709741d28b0af44d8b283cbc6dbd0c521a7f0e1e1e010ade00977df6",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 46272,
+      "sha256": "80ebfee4cd46c7049ef7e0bbd9f8f622d0747eed848b8778ae27d213c9c9a277"
+    },
+    {
+      "path": "/textures/2k/saturn.webp",
+      "id": "saturn",
+      "source": "8k_saturn.jpg",
+      "sourceSha256": "0d39a4a490c87c3edabe00a3881a29bb3418364178c79c534fe0986e97e09853",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 77904,
+      "sha256": "05da46dcf7d4cfbf0c55365d15f23fa0b156c17ea4b022155f8ee579e5c23100"
+    },
+    {
+      "path": "/textures/2k/sun.webp",
+      "id": "sun",
+      "source": "8k_sun.jpg",
+      "sourceSha256": "f22b1cfb306ddce72a7e3b628668a0175b745038ce6268557cb2f7f1bdf98b9d",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 251254,
+      "sha256": "979321b66590eabee49517d3f259c69c84e375c72d8434aa82572736faf3c9f6"
+    },
+    {
+      "path": "/textures/2k/uranus.webp",
+      "id": "uranus",
+      "source": "2k_uranus.jpg",
+      "sourceSha256": "d15239d46f82d3ea13d2b260b5b29b2a382f42f2916dae0694d0387b1204a09d",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 16030,
+      "sha256": "202e3ff75f7e751dad85af816c50f8379910e76c08580e3e877376cc4d40b88a"
+    },
+    {
+      "path": "/textures/2k/venus.webp",
+      "id": "venus",
+      "source": "4k_venus_atmosphere.jpg",
+      "sourceSha256": "a14aeba3c6ad7a56f989bb32008dec548077aeded420495b34df98f2dc14ba91",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 105874,
+      "sha256": "55ef6ec90be4766e5f9e378de78b3253211f6cfce94477919e3a8f454c55353c"
+    },
+    {
+      "path": "/textures/4k/earth-clouds.webp",
+      "id": "earth-clouds",
+      "source": "8k_earth_clouds.jpg",
+      "sourceSha256": "c792eca228989d36ebb45d3ea6ff1198be5e21a25d70d2fbcb2124ffd14ba7f5",
+      "width": 4096,
+      "height": 2048,
+      "bytes": 1970678,
+      "sha256": "a960d1e64b1108e88b0af47798f2299d803f053f16b2f50efb8030ca360bfa21"
+    },
+    {
+      "path": "/textures/4k/earth-night.webp",
+      "id": "earth-night",
+      "source": "8k_earth_nightmap.jpg",
+      "sourceSha256": "9894e83a585a22c1c425e7ca4f987a9ba625bf08ecee45d3c9dcacae3c2ad5f7",
+      "width": 4096,
+      "height": 2048,
+      "bytes": 291134,
+      "sha256": "63df546eacb5bc849e86053be9240e0cecf0bc7c24a207f6468715c47b56ffb6"
+    },
+    {
+      "path": "/textures/4k/earth.webp",
+      "id": "earth",
+      "source": "8k_earth_daymap.jpg",
+      "sourceSha256": "88ab060b6e7d241cfc590c69f528fab2b3247b738d40124cb590999a6fe44abc",
+      "width": 4096,
+      "height": 2048,
+      "bytes": 470340,
+      "sha256": "43f1f5835a6be8e2c866109402fa4fcc54c577b90db495100f2506de54ab322d"
+    },
+    {
+      "path": "/textures/4k/jupiter.webp",
+      "id": "jupiter",
+      "source": "8k_jupiter.jpg",
+      "sourceSha256": "0bd844bf20822c4e3e80882b077859833c0dac44c7e4e1e0cd63d1b1b6d43085",
+      "width": 4096,
+      "height": 2048,
+      "bytes": 1106086,
+      "sha256": "9302d00ab626810b2ffe1bfa3af9030bbb68f53547ca3c6294aa9498cc4fa0d4"
+    },
+    {
+      "path": "/textures/4k/mars.webp",
+      "id": "mars",
+      "source": "8k_mars.jpg",
+      "sourceSha256": "4cc52149924abc6ae507d63032f994e1d42a55cb82c09e002d1a567ff66c23ee",
+      "width": 4096,
+      "height": 2048,
+      "bytes": 797768,
+      "sha256": "ef360341b144b258e782e476638ba4eccc134d1587c27ec178aae54569af50cd"
+    },
+    {
+      "path": "/textures/4k/mercury.webp",
+      "id": "mercury",
+      "source": "8k_mercury.jpg",
+      "sourceSha256": "5c8bd885ae3571c6ba2cd34b3446b9c6d767e314bf0ee8c1d5c147cadd388fc3",
+      "width": 4096,
+      "height": 2048,
+      "bytes": 1994794,
+      "sha256": "7506e6f32c4c54f83976a2935de1afecfc0e54bad3bedbf0a56c62d8282367b8"
+    },
+    {
+      "path": "/textures/4k/moon.webp",
+      "id": "moon",
+      "source": "8k_moon.jpg",
+      "sourceSha256": "d1875bcec83588ca25e4802e576f6bb9f88b39e1e403cb41ff55867419c54796",
+      "width": 4096,
+      "height": 2048,
+      "bytes": 2314094,
+      "sha256": "188a5b20710c3f47e5da7317e884955a77c436c409342b931ae8aee992730a41"
+    },
+    {
+      "path": "/textures/4k/saturn.webp",
+      "id": "saturn",
+      "source": "8k_saturn.jpg",
+      "sourceSha256": "0d39a4a490c87c3edabe00a3881a29bb3418364178c79c534fe0986e97e09853",
+      "width": 4096,
+      "height": 2048,
+      "bytes": 250494,
+      "sha256": "22aa274098ad6e9424073f130857279d0b5597effeede1c22e6309fd4cb9ca36"
+    },
+    {
+      "path": "/textures/4k/sun.webp",
+      "id": "sun",
+      "source": "8k_sun.jpg",
+      "sourceSha256": "f22b1cfb306ddce72a7e3b628668a0175b745038ce6268557cb2f7f1bdf98b9d",
+      "width": 4096,
+      "height": 2048,
+      "bytes": 704652,
+      "sha256": "ce5c58f1a333eefe78d3337130847bcb71d8b1e71aa2a0ad9c116a0d4a2de685"
+    },
+    {
+      "path": "/textures/4k/venus.webp",
+      "id": "venus",
+      "source": "4k_venus_atmosphere.jpg",
+      "sourceSha256": "a14aeba3c6ad7a56f989bb32008dec548077aeded420495b34df98f2dc14ba91",
+      "width": 4096,
+      "height": 2048,
+      "bytes": 340000,
+      "sha256": "42fe7026f0be73036985b7f115a75410a1c49d447fb26b10d4f70fe8f261ec9b"
+    },
+    {
+      "path": "/textures/preview/earth.webp",
+      "id": "earth",
+      "source": "8k_earth_daymap.jpg",
+      "sourceSha256": "88ab060b6e7d241cfc590c69f528fab2b3247b738d40124cb590999a6fe44abc",
+      "width": 1024,
+      "height": 512,
+      "bytes": 46544,
+      "sha256": "6d3af1af7f7ba7b1f5ef19c756bf9292b1d6b9e637364ce3f12efc94b8d50a36"
+    },
+    {
+      "path": "/textures/preview/jupiter.webp",
+      "id": "jupiter",
+      "source": "8k_jupiter.jpg",
+      "sourceSha256": "0bd844bf20822c4e3e80882b077859833c0dac44c7e4e1e0cd63d1b1b6d43085",
+      "width": 1024,
+      "height": 512,
+      "bytes": 112026,
+      "sha256": "ba9b04ba41a86c22195a863e849ac8c23c513b90c020f67d332923d7405faf46"
+    },
+    {
+      "path": "/textures/preview/mars.webp",
+      "id": "mars",
+      "source": "8k_mars.jpg",
+      "sourceSha256": "4cc52149924abc6ae507d63032f994e1d42a55cb82c09e002d1a567ff66c23ee",
+      "width": 1024,
+      "height": 512,
+      "bytes": 65538,
+      "sha256": "27a0c37fcbb017bbbac819aa8cff2cf3edb21eb37f8c61ff11950ea12ed1fad3"
+    },
+    {
+      "path": "/textures/preview/mercury.webp",
+      "id": "mercury",
+      "source": "8k_mercury.jpg",
+      "sourceSha256": "5c8bd885ae3571c6ba2cd34b3446b9c6d767e314bf0ee8c1d5c147cadd388fc3",
+      "width": 1024,
+      "height": 512,
+      "bytes": 93640,
+      "sha256": "c45a15520a7c0449e77398f1a079dfe3b254cea33a17ef620c41e33808d06a1b"
+    },
+    {
+      "path": "/textures/preview/moon.webp",
+      "id": "moon",
+      "source": "8k_moon.jpg",
+      "sourceSha256": "d1875bcec83588ca25e4802e576f6bb9f88b39e1e403cb41ff55867419c54796",
+      "width": 1024,
+      "height": 512,
+      "bytes": 128802,
+      "sha256": "276817d495e6399a1602d5f1f547f18df29939528a0d53a37e44aadee1ad6236"
+    },
+    {
+      "path": "/textures/preview/neptune.webp",
+      "id": "neptune",
+      "source": "2k_neptune.jpg",
+      "sourceSha256": "cb42ea82709741d28b0af44d8b283cbc6dbd0c521a7f0e1e1e010ade00977df6",
+      "width": 1024,
+      "height": 512,
+      "bytes": 13326,
+      "sha256": "cf3cb51a0ce5e1f8fd80e0d7fc06c47e689eafbfeefad87d050c20b28e37b0c0"
+    },
+    {
+      "path": "/textures/preview/saturn.webp",
+      "id": "saturn",
+      "source": "8k_saturn.jpg",
+      "sourceSha256": "0d39a4a490c87c3edabe00a3881a29bb3418364178c79c534fe0986e97e09853",
+      "width": 1024,
+      "height": 512,
+      "bytes": 30134,
+      "sha256": "f597666610fe72ff78f2faad1b4d7f21b1d6c8eada068c07059e22aaaac44860"
+    },
+    {
+      "path": "/textures/preview/sun.webp",
+      "id": "sun",
+      "source": "8k_sun.jpg",
+      "sourceSha256": "f22b1cfb306ddce72a7e3b628668a0175b745038ce6268557cb2f7f1bdf98b9d",
+      "width": 1024,
+      "height": 512,
+      "bytes": 95488,
+      "sha256": "40e2ff520a82bf38534850f737d34ca809e823fae67615b1d7a05b1764527393"
+    },
+    {
+      "path": "/textures/preview/uranus.webp",
+      "id": "uranus",
+      "source": "2k_uranus.jpg",
+      "sourceSha256": "d15239d46f82d3ea13d2b260b5b29b2a382f42f2916dae0694d0387b1204a09d",
+      "width": 1024,
+      "height": 512,
+      "bytes": 5664,
+      "sha256": "4543698ce250b6aa169a30d86f17c127e9d83a8860d5d9338ea12c635a54ae15"
+    },
+    {
+      "path": "/textures/preview/venus.webp",
+      "id": "venus",
+      "source": "4k_venus_atmosphere.jpg",
+      "sourceSha256": "a14aeba3c6ad7a56f989bb32008dec548077aeded420495b34df98f2dc14ba91",
+      "width": 1024,
+      "height": 512,
+      "bytes": 32822,
+      "sha256": "820d8120580333f6fcc453e28bd6709b2090b8415653e8cf4a68dd820e4e3c32"
+    },
+    {
+      "path": "/textures/saturn-ring.webp",
+      "id": "saturn-ring",
+      "source": "8k_saturn_ring_alpha.png",
+      "sourceSha256": "f1f826933c9ff87d64ecf0518d6256b8ed990b003722794f67e96e3d2b876ae4",
+      "width": 4096,
+      "height": 4,
+      "bytes": 5996,
+      "sha256": "d7d0e1cbee2ca06cadf193e68c191afbf7f9dc48f688a2c19912fe3a2b1cf583"
+    },
+    {
+      "path": "/textures/thumbs/earth.webp",
+      "id": "earth",
+      "source": "8k_earth_daymap.jpg",
+      "sourceSha256": "88ab060b6e7d241cfc590c69f528fab2b3247b738d40124cb590999a6fe44abc",
+      "width": 128,
+      "height": 64,
+      "bytes": 1910,
+      "sha256": "62b2ddfebe9524d90224ea25f7fe6f24aa6996802f64b4f5072514c1bb8bb8be"
+    },
+    {
+      "path": "/textures/thumbs/jupiter.webp",
+      "id": "jupiter",
+      "source": "8k_jupiter.jpg",
+      "sourceSha256": "0bd844bf20822c4e3e80882b077859833c0dac44c7e4e1e0cd63d1b1b6d43085",
+      "width": 128,
+      "height": 64,
+      "bytes": 2420,
+      "sha256": "2a6f430a0ddda6cca0d57ab77706427dc3d09fb32d3c56e9e0873ac705cb8b71"
+    },
+    {
+      "path": "/textures/thumbs/mars.webp",
+      "id": "mars",
+      "source": "8k_mars.jpg",
+      "sourceSha256": "4cc52149924abc6ae507d63032f994e1d42a55cb82c09e002d1a567ff66c23ee",
+      "width": 128,
+      "height": 64,
+      "bytes": 1780,
+      "sha256": "b921f907eaf56b14b299bc2c69483c8601679c39a4578c238cc9c92039b7124c"
+    },
+    {
+      "path": "/textures/thumbs/mercury.webp",
+      "id": "mercury",
+      "source": "8k_mercury.jpg",
+      "sourceSha256": "5c8bd885ae3571c6ba2cd34b3446b9c6d767e314bf0ee8c1d5c147cadd388fc3",
+      "width": 128,
+      "height": 64,
+      "bytes": 1226,
+      "sha256": "d2d704e760058d50a637496677cf5408786a20e40cef267ed4158995280850f8"
+    },
+    {
+      "path": "/textures/thumbs/moon.webp",
+      "id": "moon",
+      "source": "8k_moon.jpg",
+      "sourceSha256": "d1875bcec83588ca25e4802e576f6bb9f88b39e1e403cb41ff55867419c54796",
+      "width": 128,
+      "height": 64,
+      "bytes": 1500,
+      "sha256": "ddd0461ebe67c590fd5a78b27b0e77e3933fff906c66b7a7b7825a2fc9bf0e33"
+    },
+    {
+      "path": "/textures/thumbs/neptune.webp",
+      "id": "neptune",
+      "source": "2k_neptune.jpg",
+      "sourceSha256": "cb42ea82709741d28b0af44d8b283cbc6dbd0c521a7f0e1e1e010ade00977df6",
+      "width": 128,
+      "height": 64,
+      "bytes": 640,
+      "sha256": "7f318e7efb1097a92c461e3fe157458e8ad9633c6e9fc01ba2425124e4c8236b"
+    },
+    {
+      "path": "/textures/thumbs/saturn.webp",
+      "id": "saturn",
+      "source": "8k_saturn.jpg",
+      "sourceSha256": "0d39a4a490c87c3edabe00a3881a29bb3418364178c79c534fe0986e97e09853",
+      "width": 128,
+      "height": 64,
+      "bytes": 932,
+      "sha256": "e76430764c407006ab7de8143a9e36f5236b3b54dd370875d3555a97dbd39f5f"
+    },
+    {
+      "path": "/textures/thumbs/sun.webp",
+      "id": "sun",
+      "source": "8k_sun.jpg",
+      "sourceSha256": "f22b1cfb306ddce72a7e3b628668a0175b745038ce6268557cb2f7f1bdf98b9d",
+      "width": 128,
+      "height": 64,
+      "bytes": 2952,
+      "sha256": "20cb1dd64615291bfc09aa682b8b1790f518958d55e0791ffb73efdd01d7a9a6"
+    },
+    {
+      "path": "/textures/thumbs/uranus.webp",
+      "id": "uranus",
+      "source": "2k_uranus.jpg",
+      "sourceSha256": "d15239d46f82d3ea13d2b260b5b29b2a382f42f2916dae0694d0387b1204a09d",
+      "width": 128,
+      "height": 64,
+      "bytes": 312,
+      "sha256": "447353df794189abbe0883389832928cd00d2ddeda31181b2ec9f1ada7cec4fa"
+    },
+    {
+      "path": "/textures/thumbs/venus.webp",
+      "id": "venus",
+      "source": "4k_venus_atmosphere.jpg",
+      "sourceSha256": "a14aeba3c6ad7a56f989bb32008dec548077aeded420495b34df98f2dc14ba91",
+      "width": 128,
+      "height": 64,
+      "bytes": 1700,
+      "sha256": "c0281cf2da7cf87170eee36ff550a4549047bdcab1e5036f77e4f4ce0ab21628"
+    }
+  ]
+}
